@@ -29,3 +29,4 @@
 
 
 ### TOA (Wrapped)
+<img width="946" height="1098" alt="_Diagrama de flujo" src="https://github.com/user-attachments/assets/5d377951-52c9-46a0-9123-e0acedc70ad6" />
