@@ -24,6 +24,8 @@
 
 ### Mostrar mejor producto
 
+![WhatsApp Image 2026-03-08 at 20 00 51](https://github.com/user-attachments/assets/a7a7294a-88ac-4dfe-af6d-a7f81caed574)
+
 
 ### Mostrar ranking de marcas
 
