@@ -7,6 +7,7 @@
 
 ### Dar de baja cliente
 
+### Mostrar factura por cliente
 
 ### Mostrar un cliente
 
