@@ -4,6 +4,7 @@
 
 ### Dar de alta cliente
 
+![44562](https://github.com/user-attachments/assets/1b956ded-1b57-40a4-aa9f-91e1e38741b1)
 
 ### Dar de baja cliente
 
