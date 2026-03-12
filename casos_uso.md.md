@@ -44,7 +44,7 @@
 - Mostrar información por ID (mostrar productos de una marca)
 - Mostrar productos de una marca
 - Modificar
-- Mostrar ranking de marcas
+- _Mostrar ranking de marcas_
 
 ### TOA (Resumen mensual)
 - Accede a cada subsistema para obtener mejores resultados y mostrarlos
