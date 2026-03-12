@@ -8,6 +8,8 @@
 
 ### Dar de baja cliente
 
+![DiagramaActividad_DarDeBaja](https://github.com/user-attachments/assets/544a5ad8-b206-419c-b606-868fc20a6167)
+
 ### Mostrar factura por cliente
 
 ### Mostrar un cliente
