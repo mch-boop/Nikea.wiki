@@ -1,1 +1,7 @@
 - [Modelo de dominio](modelo_domiinio.md)
+- [Clases](clases.md)
+- [Relaciones](relacines.md)
+- [Casos de Uso](casos_uso.md)
+- [Transfers](transfers.md)
+- [DAOs](daos.md)
+- [Ideas de ampliación](ideas_extra.md)
