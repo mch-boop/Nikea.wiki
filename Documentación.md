@@ -4,4 +4,3 @@
 - [Casos de Uso](casos_uso.md)
 - [Transfers](transfers.md)
 - [DAOs](daos.md)
-- [Ideas de ampliación](ideas_extra.md)
